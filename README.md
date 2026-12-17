@@ -13,19 +13,6 @@
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Erreur32&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?sername=Erreur32&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)
 
 
-https://www.trygitwrap.com/Erreur32
-
- <!-- <img src="https://github-readme-stats.vercel.app/api?username=Erreur32&show_icons=true&count_private=true&show_icons=true&theme=dracula"  title="Erreur32 repo" style="height: 180px ;width: auto;"/>
-	
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=erreur32&show_icons=true&count_private=true" align="center" /></div>  
- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erreur32&layout=compact&show_icons=true&theme=bear&hide=javascript,css" title="Erreur32 repo stat"  align="center"  style="height: 190px ;width: auto;" /> 
-![](https://github-readme-stats.vercel.app/api?username=Erreur32&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Erreur32&theme=dark&hide_border=false)
---><br/>
-<!-- ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Erreur32&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact) -->
-
-
-	
  <br/> <img src="https://img.shields.io/badge/ECHO-System-blue" title="Echosystem.fr logo badge"></a>
 
 	
@@ -49,13 +36,15 @@ graph TD;
 ![Apache](https://img.shields.io/badge/-Apache-05122A?style=flat&logo=Apache)
 ![Nginx Proxy Manager](https://img.shields.io/badge/Nginx--Proxy--Manager-05122A?style=flat&logo=nginx)
 
-</div>  
-<h2 align="center"> Top Projects </h2>
-<br>
+<!--
+<h2 align="center">Activity Graph</h2>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Erreur32&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img src="https://graph.echosystem.fr/graph?username=Erreur32&theme=tokyo-night" alt="Activity graph" width="100%" />
+  </a>
+</p>
+ -->
 
 ---
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
