@@ -47,6 +47,7 @@ graph TD;
  -->
 
 ---
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in )
 
 https://metrics.lecoq.io/about/Erreur32
+ -->
