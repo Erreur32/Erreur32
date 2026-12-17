@@ -1,3 +1,4 @@
+
 <div align="center">
 
 
@@ -7,10 +8,10 @@
 	
 
 
-
-
 ## Github Stats  
-<img width="696" height="1134" alt="github-wrapped-Erreur32" src="https://github.com/user-attachments/assets/83dc2ff5-af42-413b-a5f5-f9c38465103d" />
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Erreur32&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?sername=Erreur32&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)
+
 
 https://www.trygitwrap.com/Erreur32
 
@@ -21,7 +22,7 @@ https://www.trygitwrap.com/Erreur32
 ![](https://github-readme-stats.vercel.app/api?username=Erreur32&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Erreur32&theme=dark&hide_border=false)
 --><br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Erreur32&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<!-- ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Erreur32&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact) -->
 
 
 	
